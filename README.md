@@ -1,6 +1,4 @@
 <img src="https://image.pollinations.ai/prompt/A%20wide%20cinematic%20cyberpunk%20banner,%20a%20vintage%20typewriter%20morphing%20into%20glowing%20neon%20code%20and%20node-based%20interface,%20dark%20room,%20hacker%20vibe,%20blue%20and%20purple%20neon%20lighting,%208k?width=1500&height=500&nologo=true" width="100%" style="border-radius: 20px; box-shadow: 0 10px 30px rgba(0,255,255,0.1);" />
-## Hi there 👋
-
 <!--
 **yepmask/yepmask** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
