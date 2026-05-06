@@ -28,7 +28,4 @@ Now, I'm learning how to build tools that bridge the gap between imagination and
 - 🎨 **ComfyUI**: Mastering node-based workflows for cinematic storytelling.
 - 📚 **Learning**: Diving into TypeScript, CSS, and AI agents.
 
-### 📊 GitHub Stats
-![yepmask's Stats](https://github-readme-stats.vercel.app/api?username=yepmask&show_icons=true&theme=tokyonight)
-
 > *"One error at a time, bringing stories to life."*
